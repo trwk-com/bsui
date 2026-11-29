@@ -1,0 +1,22 @@
+{
+  "name": "bsui-examples-simple-form",
+  "version": "1.0.0",
+  "description": "",
+  "author": "thomas.kipp@outlook.com",
+  "type": "module",
+  "scripts": {
+    "build": "node ./build.js",
+    "postinstall": "node run build"
+  },
+  "dependencies": {
+    "bootstrap": "^6.0.0-alpha.2",
+    "bsui": "file:../../"
+  },
+  "devDependencies": {
+    "css-loader": "^7.1.5",
+    "style-loader": "^4.0.0",
+    "ts-loader": "^9.6.2",
+    "typescript": "^7.0.2",
+    "webpack-cli": "^7.3.1"
+  }
+}

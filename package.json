@@ -1,0 +1,16 @@
+{
+  "name": "bsui",
+  "version": "1.0.0",
+  "description": "",
+  "author": "thomas.kipp@outlook.com",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node build.js"
+  },
+  "dependencies": {
+    "bootstrap": "^6.0.0-alpha.2"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

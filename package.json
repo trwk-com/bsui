@@ -5,10 +5,11 @@
   "author": "thomas.kipp@outlook.com",
   "type": "module",
   "scripts": {
-    "postinstall": "node build.js"
+    "postinstall": "tsc -b"
   },
   "dependencies": {
-    "bootstrap": "^6.0.0-alpha.2"
+    "bootstrap": "^6.0.0-alpha.2",
+    "bootstrap-icons": "^1.13.2"
   },
   "devDependencies": {
     "typescript": "^7.0.2"
